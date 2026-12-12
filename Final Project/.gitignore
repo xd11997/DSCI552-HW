@@ -1,0 +1,9 @@
+# Dataset (about 300MB, not required for submission)
+data/
+data.zip
+
+# Local backup of the notebook
+*_backup.ipynb
+
+# macOS
+.DS_Store
